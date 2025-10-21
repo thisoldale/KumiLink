@@ -10,3 +10,7 @@
 
 # Environment variables
 .env
+/backend/.env.test
+
+# Uploads
+/backend/uploads

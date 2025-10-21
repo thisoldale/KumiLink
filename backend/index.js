@@ -9,6 +9,8 @@ const port = process.env.PORT || 3001;
 app.use(cors());
 app.use(express.json());
 
+app.use('/uploads', express.static('uploads'));
+
 app.use('/api/auth', authRouter);
 app.use('/api/projects', projectsRouter);
 
